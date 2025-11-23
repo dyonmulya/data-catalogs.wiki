@@ -80,9 +80,9 @@ erDiagram
 <p><strong>Format Available</strong></p>
 <p>Click one of the buttons below to view "language families" data:</p>
 <p>
-    <a target="_blank" title="Json format of language families" href="https://github.com/dyonmulya/resources/blob/main/assets/data/json/lang_families.json"><img alt="Json format of language families" src="https://img.shields.io/badge/language%20families-118%20records-000000?logo=json"/></a>
-    <a target="_blank" title="PHP format of language families" href="https://github.com/dyonmulya/resources/blob/main/assets/data/php/lang_families.php"><img alt="PHP format of language families" src="https://img.shields.io/badge/language%20families-118%20records-787CB5?logo=php"/></a>
-    <a target="_blank" title="XML format of language families" href="https://github.com/dyonmulya/resources/blob/main/assets/data/xml/lang_families.xml"><img alt="XML format of language families" src="https://img.shields.io/badge/language%20families-118%20records-f1662a?logo=xml"/></a>
+    <a target="_blank" title="Json format of language families" href="https://github.com/dyonmulya/data-catalogs/blob/main/assets/data/json/lang_families.json"><img alt="Json format of language families" src="https://img.shields.io/badge/language%20families-118%20records-000000?logo=json"/></a>
+    <a target="_blank" title="PHP format of language families" href="https://github.com/dyonmulya/data-catalogs/blob/main/assets/data/php/lang_families.php"><img alt="PHP format of language families" src="https://img.shields.io/badge/language%20families-118%20records-787CB5?logo=php"/></a>
+    <a target="_blank" title="XML format of language families" href="https://github.com/dyonmulya/data-catalogs/blob/main/assets/data/xml/lang_families.xml"><img alt="XML format of language families" src="https://img.shields.io/badge/language%20families-118%20records-f1662a?logo=xml"/></a>
 </p>
 
 <h2>Language Scopes</h2>
@@ -144,9 +144,9 @@ erDiagram
 <p><strong>Format Available</strong></p>
 <p>Click one of the buttons below to view "language scopes" data:</p>
 <p>
-    <a target="_blank" title="Json format of language scopes" href="https://github.com/dyonmulya/resources/blob/main/assets/data/json/lang_scopes.json"><img alt="Json format of language scopes" src="https://img.shields.io/badge/language%20scopes-3%20records-000000?logo=json"/></a>
-    <a target="_blank" title="PHP format of language scopes" href="https://github.com/dyonmulya/resources/blob/main/assets/data/php/lang_scopes.php"><img alt="PHP format of language scopes" src="https://img.shields.io/badge/language%20scopes-3%20records-787CB5?logo=php"/></a>
-    <a target="_blank" title="XML format of language scopes" href="https://github.com/dyonmulya/resources/blob/main/assets/data/xml/lang_scopes.xml"><img alt="XML format of language scopes" src="https://img.shields.io/badge/language%20scopes-3%20records-f1662a?logo=xml"/></a>
+    <a target="_blank" title="Json format of language scopes" href="https://github.com/dyonmulya/data-catalogs/blob/main/assets/data/json/lang_scopes.json"><img alt="Json format of language scopes" src="https://img.shields.io/badge/language%20scopes-3%20records-000000?logo=json"/></a>
+    <a target="_blank" title="PHP format of language scopes" href="https://github.com/dyonmulya/data-catalogs/blob/main/assets/data/php/lang_scopes.php"><img alt="PHP format of language scopes" src="https://img.shields.io/badge/language%20scopes-3%20records-787CB5?logo=php"/></a>
+    <a target="_blank" title="XML format of language scopes" href="https://github.com/dyonmulya/data-catalogs/blob/main/assets/data/xml/lang_scopes.xml"><img alt="XML format of language scopes" src="https://img.shields.io/badge/language%20scopes-3%20records-f1662a?logo=xml"/></a>
 </p>
 
 <h2>Language Scripts</h2>
@@ -232,9 +232,9 @@ erDiagram
 <p><strong>Format Available</strong></p>
 <p>Click one of the buttons below to view "language scripts" data:</p>
 <p>
-    <a target="_blank" title="Json format of language scripts" href="https://github.com/dyonmulya/resources/blob/main/assets/data/json/lang_scripts.json"><img alt="Json format of language scripts" src="https://img.shields.io/badge/language%20scripts-29%20records-000000?logo=json"/></a>
-    <a target="_blank" title="PHP format of language scripts" href="https://github.com/dyonmulya/resources/blob/main/assets/data/php/lang_scripts.php"><img alt="PHP format of language scripts" src="https://img.shields.io/badge/language%20scripts-29%20records-787CB5?logo=php"/></a>
-    <a target="_blank" title="XML format of language scripts" href="https://github.com/dyonmulya/resources/blob/main/assets/data/xml/lang_scripts.xml"><img alt="XML format of language scripts" src="https://img.shields.io/badge/language%20scripts-29%20records-f1662a?logo=xml"/></a>
+    <a target="_blank" title="Json format of language scripts" href="https://github.com/dyonmulya/data-catalogs/blob/main/assets/data/json/lang_scripts.json"><img alt="Json format of language scripts" src="https://img.shields.io/badge/language%20scripts-29%20records-000000?logo=json"/></a>
+    <a target="_blank" title="PHP format of language scripts" href="https://github.com/dyonmulya/data-catalogs/blob/main/assets/data/php/lang_scripts.php"><img alt="PHP format of language scripts" src="https://img.shields.io/badge/language%20scripts-29%20records-787CB5?logo=php"/></a>
+    <a target="_blank" title="XML format of language scripts" href="https://github.com/dyonmulya/data-catalogs/blob/main/assets/data/xml/lang_scripts.xml"><img alt="XML format of language scripts" src="https://img.shields.io/badge/language%20scripts-29%20records-f1662a?logo=xml"/></a>
 </p>
 
 <h2>Language Types</h2>
@@ -296,9 +296,9 @@ erDiagram
 <p><strong>Format Available</strong></p>
 <p>Click one of the buttons below to view "language types" data:</p>
 <p>
-    <a target="_blank" title="Json format of language types" href="https://github.com/dyonmulya/resources/blob/main/assets/data/json/lang_types.json"><img alt="Json format of language types" src="https://img.shields.io/badge/language%20types-6%20records-000000?logo=json"/></a>
-    <a target="_blank" title="PHP format of language types" href="https://github.com/dyonmulya/resources/blob/main/assets/data/php/lang_types.php"><img alt="PHP format of language types" src="https://img.shields.io/badge/language%20types-6%20records-787CB5?logo=php"/></a>
-    <a target="_blank" title="XML format of language types" href="https://github.com/dyonmulya/resources/blob/main/assets/data/xml/lang_types.xml"><img alt="XML format of language types" src="https://img.shields.io/badge/language%20types-6%20records-f1662a?logo=xml"/></a>
+    <a target="_blank" title="Json format of language types" href="https://github.com/dyonmulya/data-catalogs/blob/main/assets/data/json/lang_types.json"><img alt="Json format of language types" src="https://img.shields.io/badge/language%20types-6%20records-000000?logo=json"/></a>
+    <a target="_blank" title="PHP format of language types" href="https://github.com/dyonmulya/data-catalogs/blob/main/assets/data/php/lang_types.php"><img alt="PHP format of language types" src="https://img.shields.io/badge/language%20types-6%20records-787CB5?logo=php"/></a>
+    <a target="_blank" title="XML format of language types" href="https://github.com/dyonmulya/data-catalogs/blob/main/assets/data/xml/lang_types.xml"><img alt="XML format of language types" src="https://img.shields.io/badge/language%20types-6%20records-f1662a?logo=xml"/></a>
 </p>
 
 <h2>Languages</h2>
@@ -456,9 +456,9 @@ erDiagram
 <p><strong>Format Available</strong></p>
 <p>Click one of the buttons below to view "languages" data:</p>
 <p>
-    <a target="_blank" title="Json format of languages" href="https://github.com/dyonmulya/resources/blob/main/assets/data/json/languages.json"><img alt="Json format of languages" src="https://img.shields.io/badge/languages-183%20records-000000?logo=json"/></a>
-    <a target="_blank" title="PHP format of languages" href="https://github.com/dyonmulya/resources/blob/main/assets/data/php/languages.php"><img alt="PHP format of languages" src="https://img.shields.io/badge/languages-183%20records-787CB5?logo=php"/></a>
-    <a target="_blank" title="XML format of languages" href="https://github.com/dyonmulya/resources/blob/main/assets/data/xml/languages.xml"><img alt="XML format of languages" src="https://img.shields.io/badge/languages-183%20records-f1662a?logo=xml"/></a>
+    <a target="_blank" title="Json format of languages" href="https://github.com/dyonmulya/data-catalogs/blob/main/assets/data/json/languages.json"><img alt="Json format of languages" src="https://img.shields.io/badge/languages-183%20records-000000?logo=json"/></a>
+    <a target="_blank" title="PHP format of languages" href="https://github.com/dyonmulya/data-catalogs/blob/main/assets/data/php/languages.php"><img alt="PHP format of languages" src="https://img.shields.io/badge/languages-183%20records-787CB5?logo=php"/></a>
+    <a target="_blank" title="XML format of languages" href="https://github.com/dyonmulya/data-catalogs/blob/main/assets/data/xml/languages.xml"><img alt="XML format of languages" src="https://img.shields.io/badge/languages-183%20records-f1662a?logo=xml"/></a>
 </p>
 
 <h2>Locales</h2>
@@ -556,7 +556,7 @@ erDiagram
 <p><strong>Format Available</strong></p>
 <p>Click one of the buttons below to view "locales" data:</p>
 <p>
-    <a target="_blank" title="Json format of locales" href="https://github.com/dyonmulya/resources/blob/main/assets/data/json/locales.json"><img alt="Json format of locales" src="https://img.shields.io/badge/locales-413%20records-000000?logo=json"/></a>
-    <a target="_blank" title="PHP format of locales" href="https://github.com/dyonmulya/resources/blob/main/assets/data/php/locales.php"><img alt="PHP format of locales" src="https://img.shields.io/badge/locales-413%20records-787CB5?logo=php"/></a>
-    <a target="_blank" title="XML format of locales" href="https://github.com/dyonmulya/resources/blob/main/assets/data/xml/locales.xml"><img alt="XML format of locales" src="https://img.shields.io/badge/locales-413%20records-f1662a?logo=xml"/></a>
+    <a target="_blank" title="Json format of locales" href="https://github.com/dyonmulya/data-catalogs/blob/main/assets/data/json/locales.json"><img alt="Json format of locales" src="https://img.shields.io/badge/locales-413%20records-000000?logo=json"/></a>
+    <a target="_blank" title="PHP format of locales" href="https://github.com/dyonmulya/data-catalogs/blob/main/assets/data/php/locales.php"><img alt="PHP format of locales" src="https://img.shields.io/badge/locales-413%20records-787CB5?logo=php"/></a>
+    <a target="_blank" title="XML format of locales" href="https://github.com/dyonmulya/data-catalogs/blob/main/assets/data/xml/locales.xml"><img alt="XML format of locales" src="https://img.shields.io/badge/locales-413%20records-f1662a?logo=xml"/></a>
 </p>
